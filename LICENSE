@@ -1,0 +1,87 @@
+OmniTV — Urheberrecht und Nutzungsbedingungen
+=============================================
+
+Copyright (c) 2026 Schmenkman (https://github.com/Schmenkman).
+Alle Rechte vorbehalten.
+
+
+1. Schutzgegenstand
+-------------------
+
+OmniTV ist ein urheberrechtlich geschütztes Computerprogramm im Sinne des
+§ 69a UrhG. Der Schutz umfasst den Quelltext, die daraus erzeugten
+ausführbaren Fassungen für Android und Windows, den Aufbau und die Gestaltung
+der Benutzeroberfläche sowie den Namen und das Erscheinungsbild der
+Anwendung.
+
+Der Schutz entsteht mit der Erstellung und bedarf keiner Anmeldung oder
+Registrierung. Dass die fertigen Fassungen hier öffentlich zum Herunterladen
+bereitliegen, bedeutet keine Freigabe des Werkes und keinen Verzicht auf
+Rechte.
+
+
+2. Was erlaubt ist
+------------------
+
+Jede Person darf die hier bereitgestellten Fassungen herunterladen,
+installieren und zu privaten Zwecken nutzen, einschließlich der Nutzung der
+eingebauten Aktualisierungsfunktion.
+
+
+3. Was nicht erlaubt ist
+------------------------
+
+Ohne vorherige schriftliche Zustimmung des Rechteinhabers ist insbesondere
+untersagt:
+
+  a) das Vervielfältigen, Bearbeiten, Übersetzen oder Umarbeiten der
+     Anwendung oder von Teilen davon;
+
+  b) das Verbreiten, Weitergeben, Vermieten oder öffentliche
+     Zugänglichmachen der Anwendung oder von Teilen davon, auch in
+     veränderter Fassung;
+
+  c) das Veröffentlichen der Anwendung oder einer davon abgeleiteten
+     Anwendung in App-Stores, Verzeichnissen oder auf sonstigen
+     Vertriebswegen;
+
+  d) das Dekompilieren, Disassemblieren oder anderweitige Zurückgewinnen des
+     Quelltextes, soweit es dazu dient, die Anwendung oder Teile davon
+     nachzubilden, weiterzuverwenden oder zu verbreiten;
+
+  e) die Übernahme von Programmteilen, Strukturen oder Gestaltungselementen
+     in eigene oder fremde Projekte.
+
+Die zwingenden gesetzlichen Befugnisse der Nutzer nach §§ 69d und 69e UrhG
+bleiben unberührt. Das betrifft namentlich das Recht, zur Herstellung der
+Interoperabilität mit anderen Programmen unter den dort genannten
+Voraussetzungen zu dekompilieren. Dieses Recht deckt ausdrücklich nicht das
+Nachbilden, Weiterverwenden oder Verbreiten von OmniTV ab.
+
+
+4. Fremdbestandteile
+--------------------
+
+OmniTV bindet freie Bibliotheken anderer Urheber ein, unter anderem VLC /
+libVLC und FFmpeg (LGPL v2.1 oder später) sowie AndroidX Media3, Kotlin,
+Jetpack Compose, Compose Multiplatform, Room, OkHttp, Coil und vlcj
+(Apache-Lizenz 2.0).
+
+Diese Bestandteile unterliegen ausschließlich ihren eigenen Lizenzen und
+werden von den vorstehenden Bedingungen nicht berührt oder eingeschränkt.
+Die Einzelheiten und die Bezugsquellen der jeweiligen Quelltexte stehen in
+der README dieser Ablage.
+
+
+5. Gewährleistung und Haftung
+-----------------------------
+
+OmniTV wird ohne Gewährleistung bereitgestellt. Eine Haftung für Schäden aus
+der Nutzung ist ausgeschlossen, soweit gesetzlich zulässig.
+
+
+6. Kontakt
+----------
+
+Anfragen zu Nutzungsrechten, Lizenzen oder Kooperationen über
+https://github.com/Schmenkman/omnitv/issues

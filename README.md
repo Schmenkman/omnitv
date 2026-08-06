@@ -8,6 +8,23 @@ Die jeweils neueste Fassung liegt unter [Releases](../../releases).
 
 ---
 
+## Rechtliches
+
+OmniTV ist urheberrechtlich geschützt. Copyright © 2026 Schmenkman — alle Rechte vorbehalten.
+
+Die hier bereitgestellten Fassungen dürfen heruntergeladen, installiert und privat genutzt werden.
+Nicht erlaubt sind das Vervielfältigen, Bearbeiten und Weiterverbreiten der Anwendung, das
+Veröffentlichen in App-Stores sowie das Zurückgewinnen und Weiterverwenden des Quelltextes. Die
+vollständigen Bedingungen stehen in der Datei [LICENSE](LICENSE).
+
+Dass die fertigen Fassungen hier öffentlich bereitliegen, damit die App sich selbst aktualisieren
+kann, ist keine Freigabe des Werkes.
+
+Die im Folgenden genannten Fremdbibliotheken sind davon **nicht** betroffen — für sie gelten
+ausschließlich ihre eigenen Lizenzen.
+
+---
+
 ## Verwendete Fremdbestandteile und ihre Lizenzen
 
 OmniTV verwendet freie Bibliotheken anderer Urheber. Deren Lizenzen verlangen, dass sie genannt
